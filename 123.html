@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyon Lenses - Premium Sky Blue Warranty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --sky-blue-main: #25a6f1; 
+            --sky-blue-light: #eef7fc; 
+            --bg-light: #f8fafc;       
+            --card-bg: #ffffff;       
+            --text-dark: #0f172a;     
+            --text-muted: #64748b;    
+            --accent-gold: #dfb15b; /* اللون الذهبي الخاص بالشعار الجديد */
+            --primary-blue: #0b2240;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* --- الهيدر العلوي الحديث --- */
+        header {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(37, 166, 241, 0.15);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--sky-blue-main);
+        }
+
+        .brand-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* الشعار الذهبي الجديد المأخوذ من الصورة المرفقة */
+        .brand-logo svg {
+            width: 50px;
+            height: 50px;
+            margin-bottom: -2px;
+        }
+
+        .brand-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            line-height: 1;
+            margin-top: 2px;
+        }
+
+        .brand-sub {
+            font-size: 8px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--text-dark);
+            font-weight: 700;
+            margin-top: 3px;
+        }
+
+        .france-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            direction: ltr;
+        }
+
+        .flag-mini {
+            display: flex;
+            width: 24px;
+            height: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        .fl-b { width: 33.33%; background-color: #002395; }
+        .fl-w { width: 33.33%; background-color: #fff; }
+        .fl-r { width: 33.33%; background-color: #ED2939; }
+
+        .badge-info {
+            text-align: right;
+            direction: rtl;
+        }
+        .badge-info h5 { font-size: 12px; font-weight: 700; color: var(--text-dark); }
+        .badge-info p { font-size: 9px; color: var(--text-muted); }
+
+        /* --- البنر الأول --- */
+        .hero-showcase {
+            padding: 80px 5%;
+            background: radial-gradient(circle at 10% 90%, #f0f7ff 0%, var(--bg-light) 70%);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 550px;
+        }
+
+        .hero-text {
+            max-width: 50%;
+        }
+
+        .hero-text h1 {
+            font-size: 55px;
+            font-weight: 800;
+            color: var(--text-dark);
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .hero-text h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 10px 0 20px 0;
+            color: var(--sky-blue-main);
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        .sky-btn {
+            background-color: var(--sky-blue-main);
+            color: #fff;
+            padding: 14px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 8px 25px rgba(37, 166, 241, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .sky-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(37, 166, 241, 0.4);
+        }
+
+        .hero-image {
+            width: 45%;
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+
+        .real-glasses-img {
+            width: 100%;
+            max-width: 460px;
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 15px 30px rgba(0,0,0,0.08));
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        /* --- شريط المميزات --- */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background-color: var(--card-bg);
+            border-top: 1px solid rgba(0,0,0,0.05);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            padding: 40px 5%;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+        }
+
+        .feature-item {
+            padding: 0 20px;
+            border-left: 1px solid rgba(0,0,0,0.06);
+        }
+
+        .feature-item:last-child {
+            border-left: none;
+        }
+
+        .feature-icon {
+            font-size: 32px;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .feature-item h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+        }
+
+        .feature-item p {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* --- البنر الثاني الفاتح --- */
+        .france-promo-section {
+            background: linear-gradient(135deg, #ffffff 40%, var(--sky-blue-light) 100%);
+            padding: 80px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .promo-text {
+            max-width: 50%;
+        }
+
+        .promo-text h2 {
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .mini-blue-divider {
+            width: 70px;
+            height: 4px;
+            background-color: var(--sky-blue-main);
+            margin-bottom: 25px;
+            border-radius: 2px;
+        }
+
+        .promo-text p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #4b5e74;
+            margin-bottom: 30px;
+        }
+
+        .cursive-signature {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 28px;
+            color: var(--accent-gold);
+            direction: ltr;
+            text-align: right;
+            margin-bottom: 15px;
+        }
+
+        .france-flag-decor {
+            display: flex;
+            gap: 8px;
+        }
+        .decor-line { width: 45px; height: 4px; border-radius: 1px; }
+
+        .promo-visual {
+            width: 40%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .lens-frame {
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            background: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80') center center;
+            background-size: cover;
+            border: 8px solid #ffffff;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lens-logo-blur {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            padding: 25px;
+            border-radius: 50%;
+            text-align: center;
+            color: var(--text-dark);
+            border: 1px solid rgba(255,255,255,0.6);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        /* --- كرت الضمان الرقمي ولوحة التحكم --- */
+        .warranty-container-section {
+            padding: 80px 5%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            background-color: var(--sky-blue-light);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .section-title h3 {
+            font-size: 32px;
+            color: var(--text-dark);
+            font-weight: 800;
+        }
+
+        .w-card {
+            width: 100%;
+            max-width: 750px;
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+            border: 1px solid rgba(37, 166, 241, 0.2);
+            color: var(--text-dark);
+            direction: ltr;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .w-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(to right, #002395, #fff, #ED2939);
+        }
+
+        .w-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px dashed rgba(37, 166, 241, 0.3);
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .header-text { text-align: left; }
+        .header-text h4 { font-size: 26px; font-weight: 800; color: var(--text-dark); letter-spacing: 0.5px; }
+        .header-text p { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+
+        .lyon-black-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .lyon-black-logo svg { width: 50px; height: 50px;}
+        .lyon-logo-text { font-size: 22px; font-weight: 700; color: var(--accent-gold); line-height: 1; }
+        .lyon-logo-subtext { font-size: 8px; font-weight: 700; color: var(--text-dark); letter-spacing: 1.5px; text-transform: uppercase; margin-top: 2px;}
+
+        .w-card-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px 40px;
+            font-size: 14px;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .w-field.full-width { grid-column: span 2; }
+        .w-field { display: flex; justify-content: space-between; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px; }
+        .w-field label { color: var(--text-muted); font-weight: 600; }
+        .w-field span { font-weight: 700; color: var(--text-dark); }
+
+        .w-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            font-size: 14px;
+            margin-bottom: 30px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .w-table th { background-color: #f8fafc; color: var(--text-dark); padding: 14px; font-weight: 700; text-align: center; border-bottom: 1px solid #e2e8f0; }
+        .w-table td { padding: 14px; text-align: center; border-bottom: 1px solid #f1f5f9; font-weight: 700; color: var(--text-dark); background-color: #ffffff; }
+        .w-table tr:last-child td { border-bottom: none; }
+
+        .w-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            color: var(--text-muted);
+            border-top: 1px solid #f1f5f9;
+            padding-top: 20px;
+        }
+
+        /* لوحة التحكم التفاعلية للبيانات */
+        .control-panel {
+            width: 100%;
+            max-width: 750px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            text-align: right;
+            direction: rtl;
+            color: #333;
+            border: 1px solid #e2e8f0;
+            border-top: 5px solid var(--sky-blue-main);
+        }
+
+        .control-panel h3 { font-size: 16px; color: var(--text-dark); margin-bottom: 20px; border-bottom: 2px solid #f1f5f9; padding-bottom: 8px; }
+        .panel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; }
+        .input-group { display: flex; flex-direction: column; gap: 5px; }
+        .input-group label { font-size: 12px; font-weight: 600; color: var(--text-muted); }
+        .input-group input { padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 13px; color: var(--text-dark); outline: none; direction: ltr; text-align: left; transition: border 0.3s; }
+        .input-group input:focus { border-color: var(--sky-blue-main); }
+
+        .client-mode-badge {
+            display: none;
+            background-color: #dcfce7;
+            color: #15803d;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            header, .hero-showcase, .france-promo-section { flex-direction: column; text-align: center; gap: 40px; }
+            .hero-text, .hero-image, .promo-text, .promo-visual { max-width: 100%; width: 100%; }
+            .hero-text h1 { font-size: 40px; }
+            .features-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+            .feature-item { border-left: none; border-bottom: 1px solid #f1f5f9; padding-bottom: 15px; }
+            .feature-item:last-child { border-bottom: none; }
+            .w-card-grid { grid-template-columns: 1fr; gap: 15px; }
+            .w-card-grid .w-field.full-width { grid-column: span 1; }
+            .nav-links { display: none; }
+            .w-card { padding: 20px; }
+            .w-card-header { flex-direction: column; gap: 20px; text-align: center; }
+            .header-text { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-logo">
+            <!-- الشعار الجديد المطابق للصورة المرفقة بالكامل -->
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="38" stroke="#dfb15b" stroke-width="2.5"/>
+                <path d="M51 10 C51 10, 48 30, 41 55 C34 80, 39 88, 44 83 C49 78, 59 55, 63 43 C67 31, 35 78, 62 70" stroke="#dfb15b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="brand-title">Lyon</div>
+            <div class="brand-sub">HIGH QUALITY</div>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#" class="active">الرئيسية</a></li>
+            <li><a href="#">عن الشركة</a></li>
+            <li><a href="#">منتجاتنا</a></li>
+            <li><a href="#warranty-area">كرت الضمان</a></li>
+            <li><a href="#">تواصل معنا</a></li>
+        </ul>
+
+        <div class="france-badge">
+            <div class="flag-mini">
+                <div class="fl-b"></div><div class="fl-w"></div><div class="fl-r"></div>
+            </div>
+            <div class="badge-info">
+                <h5>تصميم وتكنولوجيا فرنسية</h5>
+                <p>French Design & Technology</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-showcase">
+        <div class="hero-text">
+            <h1>Lyon Lenses</h1>
+            <h2>الجودة الفائقة.. ضمان لرؤيتك</h2>
+            <p>عدسات متطورة بتقنية فرنسية متقدمة لتوفر لك أعلى مستويات الأداء والنقاء البصري المريح لحياتك اليومية.</p>
+            <a href="#warranty-area" class="sky-btn">التحقق من كرت الضمان <span>⚡</span></a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=600&q=80" alt="Lyon Luxury Glasses" class="real-glasses-img">
+        </div>
+    </section>
+
+    <section class="features-grid">
+        <div class="feature-item">
+            <div class="feature-icon">🛡️</div>
+            <h4>حماية مثالية</h4>
+            <p>عدسات مقاومة للخدش والانعكاس والأشعة الضارة</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">👁️</div>
+            <h4>رؤية أوضح</h4>
+            <p>تقنيات متطورة تمنحك وضوحاً وراحة بصرية</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">💎</div>
+            <h4>جودة فائقة</h4>
+            <p>مواد عالية الجودة ومعايير تصنيع عالمية</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">✅</div>
+            <h4>ضمان حقيقي</h4>
+            <p>ضمان على جميع العدسات براحة بالك</p>
+        </div>
+    </section>
+
+    <section class="france-promo-section">
+        <div class="promo-text">
+            <h2>تقنية فرنسية.. رؤية عالمية</h2>
+            <div class="mini-blue-divider"></div>
+            <p>في Lyon Lenses، ندمج أرقى معايير الهندسة والتصميم الفرنسي الفاخر مع أحدث الابتكارات في عالم البصريات وصناعة العدسات، لنمنحك تجربة بصرية نقية واستثنائية تجمع بسلاسة بين الأناقة والراحة المطلقة لحماية عينيك.</p>
+            <div class="cursive-signature">High Quality</div>
+            <div class="france-flag-decor">
+                <div class="decor-line" style="background-color: #002395;"></div>
+                <div class="decor-line" style="background-color: #ffffff; border: 1px solid #ddd;"></div>
+                <div class="decor-line" style="background-color: #ED2939;"></div>
+            </div>
+        </div>
+        <div class="promo-visual">
+            <div class="lens-frame">
+                <div class="lens-logo-blur">
+                    <h3 style="font-size: 24px; font-weight:800; color: var(--accent-gold); letter-spacing: 1px;">Lyon</h3>
+                    <p style="font-size: 9px; letter-spacing: 2px; color:var(--text-dark); font-weight:700;">HIGH QUALITY</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="warranty-container-section" id="warranty-area">
+        <div class="section-title">
+            <h3>بطاقة شهادة الضمان الرقمية</h3>
+            <p style="color: var(--text-muted); font-size:14px; margin-top:5px;">تأكيد جودة وأصالة منتجك من ليون للعدسات</p>
+        </div>
+
+        <div id="client-badge" class="client-mode-badge">🔒 تم التحقق من هذا الكرت رسمياً عبر رمز الـ QR الخاص بالعميل</div>
+
+        <div class="w-card">
+            <div class="w-card-header">
+                <div class="header-text">
+                    <h4>Warranty Certificate</h4>
+                    <p>Having the warranty card means having the original lens from Lyon</p>
+                </div>
+                
+                <div class="lyon-black-logo">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="38" stroke="#dfb15b" stroke-width="2.5"/>
+                        <path d="M51 10 C51 10, 48 30, 41 55 C34 80, 39 88, 44 83 C49 78, 59 55, 63 43 C67 31, 35 78, 62 70" stroke="#dfb15b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="lyon-logo-text">Lyon</div>
+                    <div class="lyon-logo-subtext">High Quality</div>
+                </div>
+            </div>
+
+            <div class="w-card-grid">
+                <div class="w-field"><label>Customer Name:</label> <span id="dyn-name">Al'aa Hussein</span></div>
+                <div class="w-field"><label>Purchase date:</label> <span id="dyn-date">16-5-2026</span></div>
+                
+                <div class="w-field"><label>Lens type:</label> <span id="dyn-lens">Lyon 1.56 Blue cut</span></div>
+                <div class="w-field"><label>Ref Number:</label> <span id="dyn-ref">#0001008</span></div>
+                
+                <div class="w-field full-width"><label>Store Name:</label> <span id="dyn-store">Grand Optics</span></div>
+            </div>
+
+            <table class="w-table">
+                <thead>
+                    <tr>
+                        <th>Eye</th>
+                        <th>SPH</th>
+                        <th>CYL</th>
+                        <th>AXIS</th>
+                        <th>ADD</th>
+                        <th>QTY</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>R</td>
+                        <td id="td-r-sph">+0.25</td>
+                        <td id="td-r-cyl">-1.00</td>
+                        <td id="td-r-axis">175</td>
+                        <td id="td-r-add">—</td>
+                        <td id="td-r-qty">1</td>
+                    </tr>
+                    <tr>
+                        <td>L</td>
+                        <td id="td-l-sph">+1.50</td>
+                        <td id="td-l-cyl">-1.75</td>
+                        <td id="td-l-axis">175</td>
+                        <td id="td-l-add">—</td>
+                        <td id="td-l-qty">1</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="w-card-footer">
+                <div class="french-phrase-container">
+                    <span>French design and technology</span>
+                </div>
+                <span>Thank you for your purchase</span>
+            </div>
+        </div>
+
+        <div class="control-panel" id="admin-panel">
+            <h3>🎛️ لوحة الإدارة وتوليد الـ QR لكرت الضمان</h3>
+            
+            <!-- حقل إدخال رابط الموقع لتفادي مشكلة تعطل الروابط المحلية -->
+            <div class="input-group" style="grid-column: span 3; margin-bottom: 15px;">
+                <label style="color: #e11d48; font-weight: 700;">رابط موقعك الإلكتروني الفعلي (أو اتركه كما هو إذا تم رفعه أونلاين)</label>
+                <input type="text" id="in-site-url" value="https://lyonlenses.com" style="text-align: left; border: 2px solid #fda4af;">
+            </div>
+
+            <div class="panel-grid">
+                <div class="input-group">
+                    <label>اسم العميل</label>
+                    <input type="text" id="in-name" value="Al'aa Hussein" oninput="updateCard()">
+                </div>
+                <div class="input-group">
+                    <label>تاريخ الشراء</label>
+                    <input type="text" id="in-date" value="16-5-2026" oninput="updateCard()">
+                </div>
+                <div class="input-group">
+                    <label>نوع العدسة</label>
+                    <input type="text" id="in-lens" value="Lyon 1.56 Blue cut" oninput="updateCard()">
+                </div>
+                <div class="input-group">
+                    <label>رقم المرجع</label>
+                    <input type="text" id="in-ref" value="#0001008" oninput="updateCard()">
+                </div>
+                <div class="input-group">
+                    <label>اسم المتجر</label>
+                    <input type="text" id="in-store" value="Grand Optics" oninput="updateCard()">
+                </div>
+                
+                <div class="input-group">
+                    <label>R - SPH</label>
+                    <input type="text" id="in-r-sph" value="+0.25" oninput="updateCard()">
+                </div>
+                <div class="input-group">
+                    <label>R - CYL</label>
+                    <input type="text" id="in-r-cyl" value="-1.00" oninput="updateCard()">
+                </div>
+                <div class="input-group">
+                    <label>R - AXIS</label>
+                    <input type="text" id="in-r-axis" value="175" oninput="updateCard()">
+                </div>
+
+                <div class="input-group">
+                    <label>L - SPH</label>
+                    <input type="text" id="in-l-sph" value="+1.50" oninput="updateCard()">
+                </div>
+                <div class="input-group">
+                    <label>L - CYL</label>
+                    <input type="text" id="in-l-cyl" value="-1.75" oninput="updateCard()">
+                </div>
+                <div class="input-group">
+                    <label>L - AXIS</label>
+                    <input type="text" id="in-l-axis" value="175" oninput="updateCard()">
+                </div>
+            </div>
+            
+            <button onclick="generateQRLink()" style="margin-top: 20px; background: #25a6f1; color: #fff; padding: 12px 20px; border: none; border-radius: 8px; cursor: pointer; font-weight: 700; width: 100%; font-size: 15px;">🔗 نسخ رابط الـ QR المخصص لهذا العميل</button>
+        </div>
+    </section>
+
+    <script>
+        function updateCard() {
+            document.getElementById('dyn-name').innerText = document.getElementById('in-name').value;
+            document.getElementById('dyn-date').innerText = document.getElementById('in-date').value;
+            document.getElementById('dyn-lens').innerText = document.getElementById('in-lens').value;
+            document.getElementById('dyn-ref').innerText = document.getElementById('in-ref').value;
+            document.getElementById('dyn-store').innerText = document.getElementById('in-store').value;
+
+            document.getElementById('td-r-sph').innerText = document.getElementById('in-r-sph').value;
+            document.getElementById('td-r-cyl').innerText = document.getElementById('in-r-cyl').value;
+            document.getElementById('td-r-axis').innerText = document.getElementById('in-r-axis').value;
+
+            document.getElementById('td-l-sph').innerText = document.getElementById('in-l-sph').value;
+            document.getElementById('td-l-cyl').innerText = document.getElementById('in-l-cyl').value;
+            document.getElementById('td-l-axis').innerText = document.getElementById('in-l-axis').value;
+        }
+
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.has('name')) {
+                document.getElementById('dyn-name').innerText = urlParams.get('name');
+                document.getElementById('dyn-date').innerText = urlParams.get('date');
+                document.getElementById('dyn-lens').innerText = urlParams.get('lens');
+                document.getElementById('dyn-ref').innerText = urlParams.get('ref');
+                document.getElementById('dyn-store').innerText = urlParams.get('store');
+                
+                document.getElementById('td-r-sph').innerText = urlParams.get('rsph') || '—';
+                document.getElementById('td-r-cyl').innerText = urlParams.get('rcyl') || '—';
+                document.getElementById('td-r-axis').innerText = urlParams.get('raxis') || '—';
+                document.getElementById('td-l-sph').innerText = urlParams.get('lsph') || '—';
+                document.getElementById('td-l-cyl').innerText = urlParams.get('lcyl') || '—';
+                document.getElementById('td-l-axis').innerText = urlParams.get('laxis') || '—';
+
+                document.getElementById('admin-panel').style.display = 'none';
+                document.getElementById('client-badge').style.display = 'block';
+                
+                document.getElementById('warranty-area').scrollIntoView();
+            }
+        };
+
+        function generateQRLink() {
+            // حل مشكلة الرابط المحلي: نأخذ الرابط المكتوب في حقل "رابط موقعك الإلكتروني الفعلي"
+            let baseUrl = document.getElementById('in-site-url').value;
+            
+            // إزالة أي علامات استفهام زائدة من الرابط الأساسي
+            baseUrl = baseUrl.split('?')[0]; 
+
+            const queryParams = `?name=${encodeURIComponent(document.getElementById('in-name').value)}` +
+                                `&date=${encodeURIComponent(document.getElementById('in-date').value)}` +
+                                `&lens=${encodeURIComponent(document.getElementById('in-lens').value)}` +
+                                `&ref=${encodeURIComponent(document.getElementById('in-ref').value)}` +
+                                `&store=${encodeURIComponent(document.getElementById('in-store').value)}` +
+                                `&rsph=${encodeURIComponent(document.getElementById('in-r-sph').value)}` +
+                                `&rcyl=${encodeURIComponent(document.getElementById('in-r-cyl').value)}` +
+                                `&raxis=${encodeURIComponent(document.getElementById('in-r-axis').value)}` +
+                                `&lsph=${encodeURIComponent(document.getElementById('in-l-sph').value)}` +
+                                `&lcyl=${encodeURIComponent(document.getElementById('in-l-cyl').value)}` +
+                                `&laxis=${encodeURIComponent(document.getElementById('in-l-axis').value)}`;
+            
+            const fullQrUrl = baseUrl + queryParams;
+            navigator.clipboard.writeText(fullQrUrl);
+            alert("تم نسخ رابط الـ QR المخصص للعميل!\n\nملاحظة: تأكد من كتابة رابط موقعك بشكل صحيح في الخانة الحمراء ليعمل الباركود على الهواتف.");
+        }
+    </script>
+</body>
+</html>
